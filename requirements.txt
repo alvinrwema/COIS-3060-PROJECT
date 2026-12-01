@@ -1,0 +1,8 @@
+pandas
+datasets
+pyarrow
+PyYAML
+requests
+matplotlib
+packaging
+python-dotenv
